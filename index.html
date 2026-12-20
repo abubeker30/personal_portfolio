@@ -1,0 +1,1027 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Abubeker Mohammed | Web Developer, UI/UX Designer & Creative Media Specialist</title>
+  <meta name="description" content="Personal portfolio of Abubeker Mohammed - 3rd Year Information Systems Student, Web Developer, UI/UX Designer, Camera Operator, and Video Editor.">
+  <link rel="stylesheet" href="style.css">
+  <!-- Google Fonts: Inter and Outfit -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@500;600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Navigation Header -->
+  <header class="site-header" id="header">
+    <div class="nav-container">
+      <a href="#hero" class="brand-logo" aria-label="Home">
+        <span class="logo-bracket">&lt;</span>
+        <span class="logo-text">Abubeker.M</span>
+        <span class="logo-bracket">/&gt;</span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Main navigation">
+        <ul class="nav-links">
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#experience" class="nav-link">Journey</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <!-- Theme Toggle Button -->
+        <button id="theme-toggle" class="icon-button" aria-label="Toggle dark/light theme" title="Toggle theme">
+          <svg class="sun-icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <svg class="moon-icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <!-- LinkedIn Header Quick Link -->
+        <a href="https://www.linkedin.com/in/abu-moh-23a3b4457/" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm linkedin-nav-btn" title="View LinkedIn Profile">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor">
+            <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+          </svg>
+          <span>LinkedIn</span>
+        </a>
+
+        <!-- Mobile Menu Toggle -->
+        <button id="mobile-menu-btn" class="icon-button mobile-only" aria-label="Open menu" aria-expanded="false">
+          <svg class="menu-open-icon" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+          <svg class="menu-close-icon" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer Navigation -->
+    <div class="mobile-drawer" id="mobile-drawer">
+      <ul class="mobile-nav-links">
+        <li><a href="#about" class="mobile-link">About</a></li>
+        <li><a href="#skills" class="mobile-link">Skills</a></li>
+        <li><a href="#projects" class="mobile-link">Projects</a></li>
+        <li><a href="#experience" class="mobile-link">Journey</a></li>
+        <li><a href="#contact" class="mobile-link">Contact</a></li>
+        <li><a href="https://www.linkedin.com/in/abubeker-mohammed" target="_blank" rel="noopener noreferrer" class="mobile-link">Connect on LinkedIn</a></li>
+      </ul>
+      <div class="mobile-drawer-footer">
+        <a href="#contact" class="btn btn-primary btn-block">Get In Touch</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero-section" id="hero">
+      <div class="hero-background-glow"></div>
+      <div class="container hero-container">
+        <div class="hero-content">
+          <div class="status-badge">
+            <span class="status-pulse"></span>
+            <span class="status-text">🎓 3rd Year Information Systems Student &bull; Open for Projects</span>
+          </div>
+          
+          <h1 class="hero-title">
+            Hi, I'm <span class="gradient-text">Abubeker Mohammed</span>
+          </h1>
+
+          <div class="typewriter-container">
+            <span class="typewriter-prefix">I create </span>
+            <span class="typewriter-text" id="typewriter"></span>
+            <span class="typewriter-cursor">|</span>
+          </div>
+
+          <p class="hero-subtitle">
+            A versatile creator at the intersection of technology and multimedia. I specialize in developing modern web applications, designing user-centered UI/UX experiences, and crafting compelling visual stories through camera work and video editing.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">
+              <span>View My Portfolio</span>
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a href="https://www.linkedin.com/in/abubeker-mohammed" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+                <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+              </svg>
+              <span>Connect on LinkedIn</span>
+            </a>
+          </div>
+
+          <div class="social-links">
+            <a href="https://www.linkedin.com/in/abubeker-mohammed" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn" title="Connect on LinkedIn">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+              </svg>
+            </a>
+            <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="GitHub" title="GitHub Profile">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+              </svg>
+            </a>
+            <a href="mailto:abumoh187@gmail.com" class="social-link" aria-label="Email" title="Send Email (abumoh187@gmail.com)">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                <polyline points="22,6 12,13 2,6"></polyline>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-profile-card">
+            <div class="profile-frame">
+              <img src="assets/profile.jpg" alt="Abubeker Mohammed" class="profile-img">
+              
+              <!-- Floating Creative Badges -->
+              <div class="floating-badge badge-top-left">
+                <span class="badge-icon">💻</span>
+                <span class="badge-text">Web Dev</span>
+              </div>
+              <div class="floating-badge badge-top-right">
+                <span class="badge-icon">🎥</span>
+                <span class="badge-text">Camera Op</span>
+              </div>
+              <div class="floating-badge badge-bottom-left">
+                <span class="badge-icon">🎨</span>
+                <span class="badge-text">UI/UX Design</span>
+              </div>
+              <div class="floating-badge badge-bottom-right">
+                <span class="badge-icon">✂️</span>
+                <span class="badge-text">Video Editor</span>
+              </div>
+            </div>
+
+            <div class="profile-card-footer">
+              <div class="profile-footer-info">
+                <span class="profile-name">Abubeker Mohammed</span>
+                <span class="profile-sub">3rd Year &bull; Information Systems</span>
+              </div>
+              <span class="profile-status-badge">
+                <span class="status-pulse"></span>
+                <span>Open for Work</span>
+              </span>
+            </div>
+            <div class="card-glow"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Quick Metrics Strip -->
+      <div class="container">
+        <div class="metrics-bar">
+          <div class="metric-item">
+            <span class="metric-number">3rd Year</span>
+            <span class="metric-label">Information Systems Student</span>
+          </div>
+          <div class="metric-divider"></div>
+          <div class="metric-item">
+            <span class="metric-number">4-in-1</span>
+            <span class="metric-label">Dev, UI/UX, Camera & Editing</span>
+          </div>
+          <div class="metric-divider"></div>
+          <div class="metric-item">
+            <span class="metric-number">100%</span>
+            <span class="metric-label">Commitment to Quality</span>
+          </div>
+          <div class="metric-divider"></div>
+          <div class="metric-item">
+            <span class="metric-number">Open</span>
+            <span class="metric-label">Freelance & Internships</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section class="section about-section" id="about">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">About Me</span>
+          <h2 class="section-title">Technologist & Creative Storyteller</h2>
+          <p class="section-description">
+            Combining academic rigor in Information Systems with real-world development, interface design, and cinematic production.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-card main-bio">
+            <div class="bio-intro-header">
+              <img src="assets/profile.jpg" alt="Abubeker Mohammed" class="bio-avatar-img">
+              <div class="bio-header-content">
+                <h3 class="bio-name">Abubeker Mohammed</h3>
+                <span class="bio-subtitle">Information Systems Student & Creative Multimedia Specialist</span>
+              </div>
+            </div>
+
+            <div class="bio-text">
+              <p>
+                Hi, I'm <strong>Abubeker Mohammed</strong>! I am currently a <strong>3rd-year Information Systems student</strong> with a multifaceted passion for both digital technology and multimedia arts. My education equips me with strong problem-solving skills in databases, software systems, and data flow architecture.
+              </p>
+              <p>
+                Beyond system architecture, I bring digital experiences to life through <strong>front-end web development</strong> and <strong>UI/UX design in Figma</strong>, ensuring interfaces are not only intuitive and accessible, but visually inspiring.
+              </p>
+              <p>
+                As a passionate <strong>cameraman and video editor</strong>, I capture stories through the lens and polish them through dynamic pacing, sound design, and color grading. Whether building a full responsive website or producing video content, my goal is always to deliver engaging, high-impact results.
+              </p>
+            </div>
+
+            <div class="quick-details-grid">
+              <div class="detail-box">
+                <span class="detail-label">Current Academic Level:</span>
+                <span class="detail-value">3rd Year, Information Systems</span>
+              </div>
+              <div class="detail-box">
+                <span class="detail-label">Direct Email:</span>
+                <span class="detail-value"><a href="mailto:abumoh187@gmail.com" style="color: var(--accent-secondary); text-decoration: underline;">abumoh187@gmail.com</a></span>
+              </div>
+              <div class="detail-box">
+                <span class="detail-label">Primary Roles:</span>
+                <span class="detail-value">Web Dev &bull; UI/UX &bull; Video &bull; Camera</span>
+              </div>
+              <div class="detail-box">
+                <span class="detail-label">LinkedIn:</span>
+                <span class="detail-value"><a href="https://www.linkedin.com/in/abubeker-mohammed" target="_blank" rel="noopener noreferrer" style="color: var(--accent-secondary); text-decoration: underline;">linkedin.com/in/abubeker-mohammed</a></span>
+              </div>
+              <div class="detail-box">
+                <span class="detail-label">Status:</span>
+                <span class="detail-value">Open for Freelance & Project Inquiries</span>
+              </div>
+            </div>
+
+            <div class="about-cta-row">
+              <a href="https://www.linkedin.com/in/abubeker-mohammed" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+                  <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                </svg>
+                <span>Connect on LinkedIn</span>
+              </a>
+              <a href="#contact" class="btn btn-outline">Send a Message</a>
+            </div>
+          </div>
+
+          <!-- Multidisciplinary Pillars -->
+          <div class="about-pillars">
+            <div class="pillar-card">
+              <div class="pillar-icon">💻</div>
+              <div class="pillar-content">
+                <h3>Website Development</h3>
+                <p>Building clean, responsive, and cross-browser compatible web pages with semantic code and modern UI libraries.</p>
+              </div>
+            </div>
+
+            <div class="pillar-card">
+              <div class="pillar-icon">🎨</div>
+              <div class="pillar-content">
+                <h3>UI/UX Design</h3>
+                <p>Designing wireframes, interactive user flows, and aesthetic prototypes in Figma with a focus on user experience.</p>
+              </div>
+            </div>
+
+            <div class="pillar-card">
+              <div class="pillar-icon">🎥</div>
+              <div class="pillar-content">
+                <h3>Camera Operation & Cinematography</h3>
+                <p>Mastering composition, camera movement, framing, lighting setup, and visual direction for video production.</p>
+              </div>
+            </div>
+
+            <div class="pillar-card">
+              <div class="pillar-icon">✂️</div>
+              <div class="pillar-content">
+                <h3>Video Editing & Post-Production</h3>
+                <p>Crafting engaging narrative cuts, color grading, pacing, transition effects, and sound sync using industry-standard tools.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills & Tech Stack Section -->
+    <section class="section skills-section" id="skills">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">My Arsenal</span>
+          <h2 class="section-title">Skills & Creative Toolkit</h2>
+          <p class="section-description">
+            Covering full web development, UI/UX prototyping, camera craft, video editing, and information systems fundamentals.
+          </p>
+        </div>
+
+        <div class="skills-filter-tabs">
+          <button class="filter-tab active" data-skill-filter="all">All Skills</button>
+          <button class="filter-tab" data-skill-filter="web">Web Development</button>
+          <button class="filter-tab" data-skill-filter="uiux">UI/UX Design</button>
+          <button class="filter-tab" data-skill-filter="video">Video & Camera</button>
+          <button class="filter-tab" data-skill-filter="systems">Information Systems</button>
+        </div>
+
+        <div class="skills-grid" id="skills-grid">
+          <!-- Web Dev -->
+          <div class="skill-card" data-category="web">
+            <div class="skill-header">
+              <span class="skill-badge frontend">Web Dev</span>
+              <span class="skill-rating">Advanced</span>
+            </div>
+            <h4 class="skill-name">HTML5 / CSS3 / Modern JavaScript</h4>
+            <p class="skill-desc">Responsive layouts, mobile-first design, DOM scripting, CSS Flexbox & Grid, animations, and cross-browser compatibility.</p>
+            <div class="skill-tags">
+              <span>ES6+</span>
+              <span>Flexbox/Grid</span>
+              <span>Responsive</span>
+            </div>
+          </div>
+
+          <div class="skill-card" data-category="web">
+            <div class="skill-header">
+              <span class="skill-badge frontend">Frontend</span>
+              <span class="skill-rating">Intermediate</span>
+            </div>
+            <h4 class="skill-name">React & Component Frameworks</h4>
+            <p class="skill-desc">Building reusable UI components, managing application state, client-side routing, and connecting to RESTful APIs.</p>
+            <div class="skill-tags">
+              <span>React Hooks</span>
+              <span>TailwindCSS</span>
+              <span>API Integration</span>
+            </div>
+          </div>
+
+          <!-- UI/UX -->
+          <div class="skill-card" data-category="uiux">
+            <div class="skill-header">
+              <span class="skill-badge tools">UI/UX Design</span>
+              <span class="skill-rating">Advanced</span>
+            </div>
+            <h4 class="skill-name">Figma & UI Prototyping</h4>
+            <p class="skill-desc">Designing modern design systems, wireframes, high-fidelity clickable mockups, typography hierarchy, and user flow maps.</p>
+            <div class="skill-tags">
+              <span>Figma</span>
+              <span>Wireframing</span>
+              <span>Design Systems</span>
+            </div>
+          </div>
+
+          <div class="skill-card" data-category="uiux">
+            <div class="skill-header">
+              <span class="skill-badge tools">UX Research</span>
+              <span class="skill-rating">Proficient</span>
+            </div>
+            <h4 class="skill-name">User Experience & Usability</h4>
+            <p class="skill-desc">Information architecture, user personas, heuristics evaluations, accessibility (WCAG), and conversion-driven UI.</p>
+            <div class="skill-tags">
+              <span>User Journey</span>
+              <span>Accessibility</span>
+              <span>Prototypes</span>
+            </div>
+          </div>
+
+          <!-- Video & Camera -->
+          <div class="skill-card" data-category="video">
+            <div class="skill-header">
+              <span class="skill-badge devops">Camera</span>
+              <span class="skill-rating">Advanced</span>
+            </div>
+            <h4 class="skill-name">Camera Operation & Cinematography</h4>
+            <p class="skill-desc">Manual camera controls (aperture, ISO, shutter angle), gimbal stabilization, multi-angle setups, and natural/studio lighting.</p>
+            <div class="skill-tags">
+              <span>DSLR / Mirrorless</span>
+              <span>Framing</span>
+              <span>Lighting Setup</span>
+            </div>
+          </div>
+
+          <div class="skill-card" data-category="video">
+            <div class="skill-header">
+              <span class="skill-badge devops">Post-Production</span>
+              <span class="skill-rating">Advanced</span>
+            </div>
+            <h4 class="skill-name">Video Editing & Color Grading</h4>
+            <p class="skill-desc">Proficient in Premiere Pro, DaVinci Resolve, narrative cutting, sound design, speed ramping, transitions, and LUT color grading.</p>
+            <div class="skill-tags">
+              <span>Premiere Pro</span>
+              <span>DaVinci Resolve</span>
+              <span>Audio Mixing</span>
+            </div>
+          </div>
+
+          <!-- Systems -->
+          <div class="skill-card" data-category="systems">
+            <div class="skill-header">
+              <span class="skill-badge backend">IS & DB</span>
+              <span class="skill-rating">Proficient</span>
+            </div>
+            <h4 class="skill-name">Databases & SQL Management</h4>
+            <p class="skill-desc">Relational database design, ER diagrams, data modeling, SQL queries, normalization, and backend connectivity.</p>
+            <div class="skill-tags">
+              <span>MySQL / PostgreSQL</span>
+              <span>ER Diagrams</span>
+              <span>Data Modeling</span>
+            </div>
+          </div>
+
+          <div class="skill-card" data-category="systems">
+            <div class="skill-header">
+              <span class="skill-badge backend">Analysis</span>
+              <span class="skill-rating">Proficient</span>
+            </div>
+            <h4 class="skill-name">Systems Analysis & Architecture</h4>
+            <p class="skill-desc">Requirement gathering, UML diagrams, business process modeling, and software development lifecycle (SDLC) methodologies.</p>
+            <div class="skill-tags">
+              <span>SDLC</span>
+              <span>UML</span>
+              <span>Process Flow</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Projects Section -->
+    <section class="section projects-section" id="projects">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Featured Works</span>
+          <h2 class="section-title">Showcase of My Work</h2>
+          <p class="section-description">
+            Selected projects demonstrating web development, user interface design, and video production capabilities.
+          </p>
+        </div>
+
+        <div class="projects-filter-bar">
+          <button class="project-filter-btn active" data-filter="all">All Works</button>
+          <button class="project-filter-btn" data-filter="camera">Camera & Photography</button>
+          <button class="project-filter-btn" data-filter="web">Web Development</button>
+          <button class="project-filter-btn" data-filter="uiux">UI/UX Design</button>
+          <button class="project-filter-btn" data-filter="video">Video & Media</button>
+        </div>
+
+        <div class="projects-grid" id="projects-grid">
+          <!-- Camera Project 1 -->
+          <article class="project-card" data-category="camera">
+            <div class="project-preview photo-preview">
+              <img src="assets/camera-sunset-mosque.jpg" alt="Golden Serenity Sunset Photography" class="project-photo-img">
+              <span class="project-tag-badge">Camera & Photography</span>
+            </div>
+
+            <div class="project-info">
+              <h3 class="project-name">Golden Serenity - Sunset Landscape & Architectural Silhouette</h3>
+              <p class="project-summary">
+                A telephoto composition capturing the warm golden hour sky over a mosque minaret and dome, framed against layered mountain haze with birds in flight.
+              </p>
+
+              <div class="project-tech-stack">
+                <span class="tech-pill">Telephoto Framing</span>
+                <span class="tech-pill">Golden Hour</span>
+                <span class="tech-pill">Manual Exposure</span>
+                <span class="tech-pill">&copy; Bexel Khariq</span>
+              </div>
+
+              <div class="project-links">
+                <button class="btn btn-outline btn-sm modal-trigger" data-project="goldensunset">
+                  View Full Shot
+                </button>
+                <a href="https://www.linkedin.com/in/abubeker-mohammed" target="_blank" rel="noopener noreferrer" class="icon-link" aria-label="LinkedIn" title="View on LinkedIn">
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                    <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Camera Project 2 -->
+          <article class="project-card" data-category="camera">
+            <div class="project-preview photo-preview">
+              <img src="assets/camera-kombolcha-night.jpg" alt="Kombolcha Institute of Technology Night Photography" class="project-photo-img">
+              <span class="project-tag-badge">Camera & Photography</span>
+            </div>
+
+            <div class="project-info">
+              <h3 class="project-name">Kombolcha Nocturne - Architectural Night & Long Exposure</h3>
+              <p class="project-summary">
+                Long-exposure night capture of the Kombolcha Institute of Technology campus, balancing illuminated neon signs, water reflections in the plaza fountain, and ambient light.
+              </p>
+
+              <div class="project-tech-stack">
+                <span class="tech-pill">Night Photography</span>
+                <span class="tech-pill">Long Exposure</span>
+                <span class="tech-pill">Architectural</span>
+                <span class="tech-pill">Tripod Stabilization</span>
+              </div>
+
+              <div class="project-links">
+                <button class="btn btn-outline btn-sm modal-trigger" data-project="kombolchanight">
+                  View Full Shot
+                </button>
+                <a href="https://www.linkedin.com/in/abubeker-mohammed" target="_blank" rel="noopener noreferrer" class="icon-link" aria-label="LinkedIn" title="View on LinkedIn">
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                    <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Camera Project 3 -->
+          <article class="project-card" data-category="camera">
+            <div class="project-preview photo-preview">
+              <img src="assets/camera-golden-cloudscape.jpg" alt="Vibrant Horizons Sunset Cloudscape" class="project-photo-img">
+              <span class="project-tag-badge">Camera & Photography</span>
+            </div>
+
+            <div class="project-info">
+              <h3 class="project-name">Vibrant Horizons - Dramatic Cloudscape & Valley Town Panorama</h3>
+              <p class="project-summary">
+                A high-dynamic-range panoramic landscape capturing dramatic cumulus cloud formations bathed in sunset amber, overlooking the valley town below.
+              </p>
+
+              <div class="project-tech-stack">
+                <span class="tech-pill">Landscape Panorama</span>
+                <span class="tech-pill">Cloudscape</span>
+                <span class="tech-pill">Dynamic Range</span>
+                <span class="tech-pill">&copy; Bexel Khariq</span>
+              </div>
+
+              <div class="project-links">
+                <button class="btn btn-outline btn-sm modal-trigger" data-project="goldencloudscape">
+                  View Full Shot
+                </button>
+                <a href="https://www.linkedin.com/in/abubeker-mohammed" target="_blank" rel="noopener noreferrer" class="icon-link" aria-label="LinkedIn" title="View on LinkedIn">
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                    <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+          <!-- Project 1: Web Development -->
+          <article class="project-card" data-category="web">
+            <div class="project-preview">
+              <div class="preview-mockup">
+                <div class="mockup-bar">
+                  <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+                  <span class="mockup-url">campushub.is-portal.edu</span>
+                </div>
+                <div class="mockup-screen screen-1">
+                  <div class="mockup-content">
+                    <div class="mockup-stat-card">
+                      <div class="mockup-line w-40"></div>
+                      <div class="mockup-line w-80"></div>
+                    </div>
+                    <div class="mockup-chart-row">
+                      <div class="mockup-bar-graph h-60"></div>
+                      <div class="mockup-bar-graph h-90"></div>
+                      <div class="mockup-bar-graph h-40"></div>
+                      <div class="mockup-bar-graph h-75"></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <span class="project-tag-badge">Web Development</span>
+            </div>
+
+            <div class="project-info">
+              <h3 class="project-name">CampusHub - Student Portal & Resource Directory</h3>
+              <p class="project-summary">
+                A responsive web application developed for university students to access course resources, manage timetable schedules, and view academic announcements in real-time.
+              </p>
+
+              <div class="project-tech-stack">
+                <span class="tech-pill">JavaScript</span>
+                <span class="tech-pill">HTML5/CSS3</span>
+                <span class="tech-pill">SQL / Database</span>
+                <span class="tech-pill">Responsive Design</span>
+              </div>
+
+              <div class="project-links">
+                <button class="btn btn-outline btn-sm modal-trigger" data-project="campushub">
+                  View Case Study
+                </button>
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="icon-link" aria-label="GitHub Repository" title="GitHub Repo">
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: AM Perfume Seller -->
+          <article class="project-card" data-category="web">
+            <div class="project-preview perfume-preview">
+              <div class="perfume-product-gallery">
+                <img src="assets/am-perfume-valentino.webp" alt="Valentino fragrance available at AM Perfume Seller" class="perfume-product-image">
+                <img src="assets/am-perfume-intense.webp" alt="Intense fragrance available at AM Perfume Seller" class="perfume-product-image">
+              </div>
+              <span class="project-tag-badge">E-commerce Website</span>
+            </div>
+
+            <div class="project-info">
+              <h3 class="project-name">AM Perfume Seller - Online Fragrance Store</h3>
+              <p class="project-summary">
+                A modern perfume-selling storefront designed to present premium fragrances, spotlight featured products, and give customers a smooth mobile-friendly shopping experience.
+              </p>
+
+              <div class="project-tech-stack">
+                <span class="tech-pill">E-commerce</span>
+                <span class="tech-pill">Product Catalog</span>
+                <span class="tech-pill">Responsive Design</span>
+                <span class="tech-pill">UI/UX</span>
+              </div>
+
+              <div class="project-links">
+                <button class="btn btn-outline btn-sm modal-trigger" data-project="amperfumeseller">
+                  View Case Study
+                </button>
+                <a href="#contact" class="icon-link" aria-label="Ask about AM Perfume Seller" title="Ask about this project">
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 15a4 4 0 0 1-4 4H8l-5 3V7a4 4 0 0 1 4-4h10a4 4 0 0 1 4 4z"></path>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3: UI/UX Design -->
+          <article class="project-card" data-category="uiux">
+            <div class="project-preview">
+              <div class="preview-mockup">
+                <div class="mockup-bar">
+                  <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+                  <span class="mockup-url">figma.com/@abubeker/finflow-app</span>
+                </div>
+                <div class="mockup-screen screen-2">
+                  <div class="mockup-content">
+                    <div class="mockup-cards-grid">
+                      <div class="mockup-mini-card"></div>
+                      <div class="mockup-mini-card"></div>
+                    </div>
+                    <div class="mockup-wave-line"></div>
+                  </div>
+                </div>
+              </div>
+              <span class="project-tag-badge">UI/UX Prototype</span>
+            </div>
+
+            <div class="project-info">
+              <h3 class="project-name">FinFlow - Mobile Financial Wallet & Budgeting UI</h3>
+              <p class="project-summary">
+                Complete UI/UX design case study for a mobile wallet app. Built user personas, wireframes, user testing journeys, and interactive high-fidelity Figma components with a dark mode theme.
+              </p>
+
+              <div class="project-tech-stack">
+                <span class="tech-pill">Figma</span>
+                <span class="tech-pill">UI Design</span>
+                <span class="tech-pill">Prototyping</span>
+                <span class="tech-pill">Design System</span>
+              </div>
+
+              <div class="project-links">
+                <button class="btn btn-outline btn-sm modal-trigger" data-project="finflow">
+                  View Case Study
+                </button>
+                <a href="https://www.linkedin.com/in/abubeker-mohammed" target="_blank" rel="noopener noreferrer" class="icon-link" aria-label="LinkedIn" title="View on LinkedIn">
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                    <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3: Video & Media -->
+          <article class="project-card" data-category="video">
+            <div class="project-preview">
+              <div class="preview-mockup">
+                <div class="mockup-bar">
+                  <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+                  <span class="mockup-url">youtube.com/watch?v=cinematic-reel</span>
+                </div>
+                <div class="mockup-screen screen-3">
+                  <div class="mockup-content">
+                    <div class="mockup-terminal">
+                      <span class="term-green">▶ 4K Cine Video [24fps - 10-bit Log]</span>
+                      <span class="term-blue">&gt; Edited in Premiere Pro & DaVinci Resolve</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <span class="project-tag-badge">Cinematography & Edit</span>
+            </div>
+
+            <div class="project-info">
+              <h3 class="project-name">Urban Pulse - Cinematic Video & Event Highlight Reel</h3>
+              <p class="project-summary">
+                Camera operation, shot composition, dynamic gimbal motion, sound design, and color grading for an energetic event highlight video, edited to capture audience emotion and rhythm.
+              </p>
+
+              <div class="project-tech-stack">
+                <span class="tech-pill">Camera Operator</span>
+                <span class="tech-pill">Premiere Pro</span>
+                <span class="tech-pill">DaVinci Resolve</span>
+                <span class="tech-pill">Color Grading</span>
+              </div>
+
+              <div class="project-links">
+                <button class="btn btn-outline btn-sm modal-trigger" data-project="urbanpulse">
+                  View Details
+                </button>
+                <a href="https://www.linkedin.com/in/abubeker-mohammed" target="_blank" rel="noopener noreferrer" class="icon-link" aria-label="LinkedIn" title="View on LinkedIn">
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                    <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Career Experience & Education Timeline -->
+    <section class="section experience-section" id="experience">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">My Path</span>
+          <h2 class="section-title">Education & Experience</h2>
+          <p class="section-description">
+            A journey showing my academic progression in Information Systems alongside hands-on freelance creative work.
+          </p>
+        </div>
+
+        <div class="timeline-container">
+          <!-- Timeline Item 1 -->
+          <div class="timeline-item">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <div class="timeline-header">
+                <span class="timeline-role">3rd Year Information Systems Student</span>
+                <span class="timeline-date">2022 - Present</span>
+              </div>
+              <h4 class="timeline-company">B.S. in Information Systems</h4>
+              <p class="timeline-desc">
+                Currently excelling in core information systems subjects including Database Management Systems (DBMS), Systems Analysis and Design, Computer Programming, Web Technologies, and Business Data Communications.
+              </p>
+              <div class="timeline-tags">
+                <span>Information Systems</span>
+                <span>Systems Analysis</span>
+                <span>SQL / Databases</span>
+                <span>Web Architecture</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Timeline Item 2 -->
+          <div class="timeline-item">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <div class="timeline-header">
+                <span class="timeline-role">Freelance Web Developer & UI/UX Designer</span>
+                <span class="timeline-date">2023 - Present</span>
+              </div>
+              <h4 class="timeline-company">Freelance / Independent Projects</h4>
+              <p class="timeline-desc">
+                Designing custom website wireframes and interactive prototypes in Figma, and developing clean, responsive HTML/CSS/JavaScript websites for local clients and student initiatives.
+              </p>
+              <div class="timeline-tags">
+                <span>Figma</span>
+                <span>HTML5 / CSS3</span>
+                <span>JavaScript</span>
+                <span>Responsive Web</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Timeline Item 3 -->
+          <div class="timeline-item">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <div class="timeline-header">
+                <span class="timeline-role">Videographer & Video Editor</span>
+                <span class="timeline-date">2022 - Present</span>
+              </div>
+              <h4 class="timeline-company">Creative Media Projects</h4>
+              <p class="timeline-desc">
+                Filming events, commercial promos, and digital content with manual camera settings and gimbals. Editing footage in Premiere Pro and DaVinci Resolve with attention to pacing, audio balance, and color grading.
+              </p>
+              <div class="timeline-tags">
+                <span>Camera Operation</span>
+                <span>Premiere Pro</span>
+                <span>DaVinci Resolve</span>
+                <span>Color Grading</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Get In Touch</span>
+          <h2 class="section-title">Let's Collaborate</h2>
+          <p class="section-description">
+            Looking for a website developer, UI/UX designer, or camera/video editor? Connect with me directly on LinkedIn or send a message below!
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Contact Info Cards -->
+          <div class="contact-info-panel">
+            <!-- Dedicated LinkedIn Card -->
+            <a href="https://www.linkedin.com/in/abubeker-mohammed" target="_blank" rel="noopener noreferrer" class="contact-card linkedin-featured-card" title="Visit LinkedIn Profile">
+              <div class="contact-card-icon linkedin-icon-bg">
+                <svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor">
+                  <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                </svg>
+              </div>
+              <div class="contact-card-content">
+                <span class="contact-card-label">Primary Professional Profile</span>
+                <span class="contact-card-value">linkedin.com/in/abubeker-mohammed ↗</span>
+              </div>
+            </a>
+
+            <div class="contact-card">
+              <div class="contact-card-icon">
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                  <polyline points="22,6 12,13 2,6"></polyline>
+                </svg>
+              </div>
+              <div class="contact-card-content">
+                <span class="contact-card-label">Email Address</span>
+                <a href="mailto:abumoh187@gmail.com" class="contact-card-value">abumoh187@gmail.com</a>
+              </div>
+            </div>
+
+            <div class="contact-card">
+              <div class="contact-card-icon">
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <polyline points="12 6 12 12 16 14"></polyline>
+                </svg>
+              </div>
+              <div class="contact-card-content">
+                <span class="contact-card-label">Availability</span>
+                <span class="contact-card-value">Open for Freelance Projects & Internships</span>
+              </div>
+            </div>
+
+            <div class="social-panel">
+              <span class="social-panel-label">Connect across platforms</span>
+              <div class="social-links large">
+                <a href="https://www.linkedin.com/in/abubeker-mohammed" target="_blank" rel="noopener noreferrer" class="social-link" title="Connect on LinkedIn">
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor">
+                    <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                  </svg>
+                </a>
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="social-link" title="GitHub">
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Interactive Contact Form -->
+          <div class="contact-form-container">
+            <form id="contact-form" class="contact-form" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="name">Your Name <span class="required">*</span></label>
+                  <input type="text" id="name" name="name" placeholder="John Doe" required>
+                  <span class="error-msg" id="name-error">Please enter your name</span>
+                </div>
+                <div class="form-group">
+                  <label for="email">Your Email <span class="required">*</span></label>
+                  <input type="email" id="email" name="email" placeholder="john@example.com" required>
+                  <span class="error-msg" id="email-error">Please enter a valid email</span>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="subject">Project Type / Subject</label>
+                <input type="text" id="subject" name="subject" placeholder="Web Development / UI/UX / Video Project">
+              </div>
+
+              <div class="form-group">
+                <label for="message">Your Message <span class="required">*</span></label>
+                <textarea id="message" name="message" rows="5" placeholder="Tell me about your idea, requirements, or timeline..." required></textarea>
+                <span class="error-msg" id="message-error">Please write a message</span>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-block" id="submit-btn">
+                <span class="btn-text">Send Message to Abubeker</span>
+                <svg class="send-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="22" y1="2" x2="11" y2="13"></line>
+                  <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                </svg>
+              </button>
+            </form>
+
+            <div class="form-status-alert" id="form-status" style="display: none;"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Project Details Modal Popup -->
+  <div class="modal-backdrop" id="project-modal" aria-hidden="true" role="dialog" aria-labelledby="modal-title">
+    <div class="modal-card">
+      <button class="modal-close-btn" id="modal-close" aria-label="Close dialog">&times;</button>
+      <div class="modal-header">
+        <span class="modal-badge" id="modal-badge">Project</span>
+        <h3 class="modal-title" id="modal-title">Project Title</h3>
+      </div>
+      <div class="modal-body">
+        <div class="modal-image-container" id="modal-image-box" style="display: none;">
+          <img src="" alt="" id="modal-image" class="modal-preview-img">
+        </div>
+        <p class="modal-description" id="modal-desc"></p>
+        
+        <h4 class="modal-subtitle">Highlights & Implementation Details</h4>
+        <ul class="modal-features-list" id="modal-features"></ul>
+
+        <h4 class="modal-subtitle">Skills & Tools Utilized</h4>
+        <div class="modal-tech-stack" id="modal-tech"></div>
+      </div>
+      <div class="modal-footer">
+        <a href="https://www.linkedin.com/in/abubeker-mohammed" class="btn btn-primary" id="modal-demo-btn" target="_blank" rel="noopener noreferrer">Inquire on LinkedIn</a>
+        <a href="https://github.com" class="btn btn-outline" id="modal-github-btn" target="_blank" rel="noopener noreferrer">View GitHub</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="alert" aria-live="assertive">
+    <div class="toast-icon">✓</div>
+    <div class="toast-message" id="toast-message">Message sent successfully!</div>
+  </div>
+
+  <!-- Back to Top Floating Button -->
+  <button id="back-to-top" class="back-to-top" aria-label="Back to top" title="Scroll to top">
+    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+  </button>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-container">
+      <div class="footer-brand">
+        <a href="#hero" class="brand-logo">
+          <span class="logo-bracket">&lt;</span>
+          <span class="logo-text">Abubeker.M</span>
+          <span class="logo-bracket">/&gt;</span>
+        </a>
+        <p class="footer-tagline">3rd Year Information Systems Student &bull; Web Developer &bull; UI/UX Designer &bull; Camera Operator &bull; Video Editor</p>
+      </div>
+
+      <div class="footer-nav">
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#experience">Journey</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="current-year">2026</span> Abubeker Mohammed. All rights reserved.</p>
+        <p class="footer-credit">Designed & Built with modern web standards.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
